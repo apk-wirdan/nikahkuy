@@ -1,9 +1,12 @@
 {
-  "name": "nikahkuy",
-  "main": "src/worker.js",
-  "compatibility_date": "2026-12-01",
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "my-spa",
+  "main": "src/index.js",
+  "upload_source_maps": true,
+  // Set this to today's date
+  "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": "./public",
+    "directory": "./dist",
     "binding": "ASSETS"
   }
 }
